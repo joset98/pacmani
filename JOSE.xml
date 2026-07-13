@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Usuario>
+  <Datos ID="0">
+    <Usuario>JOSE</Usuario>
+    <Clave>joset</Clave>
+    <Correo>jose_kiby98@hotmail.com</Correo>
+    <Ganadas>0</Ganadas>
+    <Perdidas>0</Perdidas>
+    <Jugadas>2</Jugadas>
+    <Abandonadas>2</Abandonadas>
+  </Datos>
+</Usuario>
+

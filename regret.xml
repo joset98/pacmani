@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Usuario>
+  <Datos ID="1">
+    <Usuario>regret</Usuario>
+    <Clave>1</Clave>
+    <Correo>fasfds</Correo>
+    <Ganadas>0</Ganadas>
+    <Perdidas>0</Perdidas>
+    <Jugadas>0</Jugadas>
+    <Abandonadas>0</Abandonadas>
+  </Datos>
+</Usuario>

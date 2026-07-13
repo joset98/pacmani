@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Usuario>
+  <Datos ID="0">
+    <Usuario>ABBY</Usuario>
+    <Clave>123</Clave>
+    <Correo>rgfdgdfg@ddg.com</Correo>
+    <Ganadas>0</Ganadas>
+    <Perdidas>0</Perdidas>
+    <Jugadas>0</Jugadas>
+    <Abandonadas>0</Abandonadas>
+  </Datos>
+</Usuario>
